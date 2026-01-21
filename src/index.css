@@ -1,0 +1,47 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins&display=swap");
+
+:root {
+  --dct-color-bg-primary: #fff;
+  --dct-color-bg-secondary: #3c9af0;
+  --dct-color-bg-tertiary: #fff;
+  --dct-color-bg-quaternary: #5e5e5e;
+
+  --dct-color-bg-two: #c8c8c8;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins";
+}
+
+a,
+a:hover {
+  text-decoration: none;
+  color: unset;
+}
+
+html,
+body {
+  background-color: var(--dct-color-bg-primary);
+}
+
+.dct-container {
+  width: 100%;
+  max-width: 746px;
+  margin: 0 auto;
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  background-color: var(--dct-color-bg-secondary);
+  padding: 35px 0;
+}
+
+@media (min-width: 746px) {
+  footer div {
+    width: 100%;
+  }
+}

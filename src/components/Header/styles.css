@@ -1,0 +1,14 @@
+header {
+    background-color: var(--dct-color-bg-secondary);
+    height: 70px;
+    display: flex;
+    align-items: center;
+}
+
+header div {
+    justify-items: center;
+}
+
+header h1 {
+    color: var(--dct-color-bg-tertiary);
+}

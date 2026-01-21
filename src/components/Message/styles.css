@@ -1,0 +1,12 @@
+.card-message {
+    border: 1px solid var(--dct-color-bg-secondary);
+    border-radius: 10px;
+    margin: 25px 20px 0px 20px;
+    padding: 25px 20px;
+    background-color: var(--dct-color-bg-tertiary);
+}
+
+.card-message p {
+    color: var(--dct-color-bg-secondary);
+    font-size: 16px;
+}
